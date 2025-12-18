@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenFlow Tasks | Beautiful To-Do App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tasks"></i> ZenFlow Tasks</h1>
+            <p class="tagline">Organize your day, achieve your goals, one task at a time</p>
+        </header>
+        
+        <div class="app-container">
+            <div class="input-section">
+                <div class="input-group">
+                    <input type="text" class="todo-input" id="todoInput" placeholder="What needs to be done?">
+                    <button class="btn btn-primary" id="addTodoBtn">
+                        <i class="fas fa-plus"></i> Add Task
+                    </button>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-box">
+                    <div class="stat-number" id="totalTasks">0</div>
+                    <div class="stat-label">Total Tasks</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="completedTasks">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" id="pendingTasks">0</div>
+                    <div class="stat-label">Pending</div>
+                </div>
+            </div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Tasks</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+                <button class="filter-btn" data-filter="high">High Priority</button>
+            </div>
+            
+            <div class="todos-section">
+                <h2 class="section-title"><i class="fas fa-clipboard-list"></i> My Tasks</h2>
+                
+                <ul class="todo-list" id="todoList">
+
+                </ul>
+                
+                <div class="empty-state" id="emptyState">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>No tasks yet</h3>
+                    <p>Add your first task using the input above to get started!</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>ZenFlow Tasks &copy; 2023 | A beautiful, intuitive todo application</p>
+        </footer>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
